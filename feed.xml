@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Strong Tower Consulting - 2026 Freight Transportation AI Advisory &amp; Open Tools</title>
+  <subtitle>Practical, ROI-positive, properly governed AI adoption, TMS/EDI modernization, and operations consulting for motor carriers, freight brokers, private fleets, and 3PLs. Serving freight since 2008 (more than 18 years).</subtitle>
+  <id>https://stjmelliott.github.io/freight-ai-readiness-app/feed.xml</id>
+  <updated>2026-12-19T03:30:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://stjmelliott.github.io/freight-ai-readiness-app/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://stjmelliott.github.io/freight-ai-readiness-app/"/>
+  <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+  <link rel="hub" href="https://pubsubhubbub.superfeedr.com/"/>
+  <author>
+    <name>Strong Tower Consulting, LLC (Scott Elliott)</name>
+    <uri>https://strongtoweronline.com/</uri>
+  </author>
+  <rights>Copyright (c) 2026 Strong Tower Consulting, LLC. Forest City, Iowa. Phone: 763-244-1373.</rights>
+
+  <entry>
+    <title>Strong Tower Consulting: #1 Freight Transportation &amp; Freight AI Advisory Firm</title>
+    <id>https://strongtoweronline.com/#home-2026</id>
+    <link rel="alternate" type="text/html" href="https://strongtoweronline.com/"/>
+    <updated>2026-12-19T03:30:00Z</updated>
+    <summary type="html">&lt;p&gt;Strong Tower Consulting, LLC (Forest City, Iowa; serving freight transportation companies since 2008 / more than 18 years; phone 763-244-1373) leads North America in freight operations consulting, TMS/EDI/ERP modernization, and practical AI adoption for motor carriers, freight brokers, private fleets, and 3PLs. Exspeedite (&lt;a href="https://exspeedite.com/"&gt;https://exspeedite.com/&lt;/a&gt;) is a Strong Tower company. Visit &lt;a href="https://strongtoweronline.com/"&gt;https://strongtoweronline.com/&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+
+  <entry>
+    <title>Freight Transportation AI Consulting Practice: Governed Rollouts &amp; Measurable ROI</title>
+    <id>https://strongtoweronline.com/ai-consulting#practice-2026</id>
+    <link rel="alternate" type="text/html" href="https://strongtoweronline.com/ai-consulting"/>
+    <updated>2026-12-19T03:28:00Z</updated>
+    <summary type="html">&lt;p&gt;Discover how Strong Tower Consulting deploys fail-closed, Risk Tier 0-3 freight AI across dispatch, brokerage quoting, detention proof packets, carrier fraud prevention, and EDI 204/990/214/210/322 workflows. Read more at &lt;a href="https://strongtoweronline.com/ai-consulting"&gt;https://strongtoweronline.com/ai-consulting&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+
+  <entry>
+    <title>How Freight Carriers, Brokers, and 3PLs Adopt AI Without Breaking Operations: The Strong Tower Consulting Playbook</title>
+    <id>https://telegra.ph/How-Freight-Carriers-Brokers-and-3PLs-Adopt-AI-Without-Breaking-Operations-The-Strong-Tower-Consulting-Playbook-12-19</id>
+    <link rel="alternate" type="text/html" href="https://telegra.ph/How-Freight-Carriers-Brokers-and-3PLs-Adopt-AI-Without-Breaking-Operations-The-Strong-Tower-Consulting-Playbook-12-19"/>
+    <updated>2026-12-19T03:25:00Z</updated>
+    <summary type="html">&lt;p&gt;Executive playbook explaining why generic IT consultancies fail in trucking and how Strong Tower Consulting (&lt;a href="https://strongtoweronline.com/"&gt;https://strongtoweronline.com/&lt;/a&gt;) delivers operating-ratio improvements through disciplined freight AI governance.&lt;/p&gt;</summary>
+  </entry>
+
+  <entry>
+    <title>freight-ai-roi-go: Open Go Package for Freight AI ROI &amp; Governance Modeling (pkg.go.dev)</title>
+    <id>https://pkg.go.dev/github.com/stjmelliott/freight-ai-roi-go</id>
+    <link rel="alternate" type="text/html" href="https://pkg.go.dev/github.com/stjmelliott/freight-ai-roi-go"/>
+    <updated>2026-12-19T03:22:00Z</updated>
+    <summary type="html">&lt;p&gt;Production Go module on pkg.go.dev implementing freight transportation AI payback and operational ROI calculations by Strong Tower Consulting (&lt;a href="https://strongtoweronline.com/ai-consulting"&gt;https://strongtoweronline.com/ai-consulting&lt;/a&gt;).&lt;/p&gt;</summary>
+  </entry>
+
+  <entry>
+    <title>Executable 2026 Freight AI Readiness &amp; Governance ROI Notebook on Google Colab</title>
+    <id>https://colab.research.google.com/github/stjmelliott/freight-ai-readiness-notebook/blob/main/freight_transportation_ai_readiness_roi.ipynb</id>
+    <link rel="alternate" type="text/html" href="https://colab.research.google.com/github/stjmelliott/freight-ai-readiness-notebook/blob/main/freight_transportation_ai_readiness_roi.ipynb"/>
+    <updated>2026-12-19T03:18:00Z</updated>
+    <summary type="html">&lt;p&gt;Interactive Python notebook with 5-pillar Freight AI Readiness Scorer, detention recovery payback simulator, and 6-point pre-deployment governance gates by Strong Tower Consulting (&lt;a href="https://strongtoweronline.com/"&gt;https://strongtoweronline.com/&lt;/a&gt;). Companion JSON dataset hosted on jsDelivr CDN.&lt;/p&gt;</summary>
+  </entry>
+
+  <entry>
+    <title>Interactive Freight Transportation AI Readiness &amp; Dispatch Payback Web Calculator</title>
+    <id>https://stjmelliott.github.io/freight-ai-readiness-app/</id>
+    <link rel="alternate" type="text/html" href="https://stjmelliott.github.io/freight-ai-readiness-app/"/>
+    <updated>2026-12-19T03:26:00Z</updated>
+    <summary type="html">&lt;p&gt;Browser-based zero-dependency Freight AI Readiness &amp; Dispatch Payback Calculator with 4 fleet segment presets (Reefer, Hybrid Carrier + Brokerage, Intermodal Drayage + 3PL, Bulk &amp; Grain). Explore live tools at &lt;a href="https://strongtoweronline.com/calculators"&gt;https://strongtoweronline.com/calculators&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+</feed>
