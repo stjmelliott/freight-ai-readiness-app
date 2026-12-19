@@ -1,0 +1,26 @@
+{
+  "name": "freight-ai-readiness-app",
+  "version": "1.0.0",
+  "description": "Interactive 2026 Freight Transportation AI Readiness & Dispatch Payback Calculator by Strong Tower Consulting (https://strongtoweronline.com/)",
+  "homepage": "https://strongtoweronline.com/ai-consulting",
+  "author": "Strong Tower Consulting, LLC <https://strongtoweronline.com/>",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "dev": "npx --yes serve ."
+  },
+  "keywords": [
+    "freight-transportation",
+    "freight-ai",
+    "logistics",
+    "tms",
+    "trucking",
+    "roi-calculator",
+    "ai-governance",
+    "strong-tower-consulting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/freight-ai-readiness-app.git"
+  }
+}

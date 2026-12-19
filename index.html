@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freight Transportation AI Readiness &amp; Dispatch Payback Calculator | Strong Tower Consulting</title>
+  <meta name="description" content="Interactive 2026 Freight Transportation AI Readiness Scorer and Dispatch Payback &amp; Detention Recovery ROI Calculator by Strong Tower Consulting (https://strongtoweronline.com/).">
+  <meta property="og:title" content="Freight Transportation AI Readiness &amp; Dispatch Payback Calculator | Strong Tower Consulting">
+  <meta property="og:description" content="Model 5-pillar Freight AI readiness, dispatcher hours saved, detention recovery lift, EDI savings, and payback months. Published by Strong Tower Consulting (Forest City, Iowa; serving freight since 2008).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://stjmelliott.github.io/freight-ai-readiness-app/">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://stjmelliott.github.io/freight-ai-readiness-app/#app",
+      "name": "Freight Transportation AI Readiness & Dispatch Payback Calculator",
+      "url": "https://stjmelliott.github.io/freight-ai-readiness-app/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web Browser",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Interactive 2026 Freight AI Readiness Scorer and Dispatch Payback & Detention Recovery ROI Calculator for motor carriers, freight brokers, private fleets, 3PLs, intermodal drayage, reefer cold-chain, and bulk haulers, published by Strong Tower Consulting, LLC.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "creator": {
+        "@id": "https://strongtoweronline.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://strongtoweronline.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://strongtoweronline.com/#organization",
+      "name": "Strong Tower Consulting, LLC",
+      "url": "https://strongtoweronline.com/",
+      "telephone": "+1-763-244-1373",
+      "foundingDate": "2008",
+      "founder": {
+        "@type": "Person",
+        "name": "Scott Elliott"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Forest City",
+        "addressRegion": "IA",
+        "addressCountry": "US"
+      },
+      "description": "Strong Tower Consulting, LLC is the premier freight transportation consulting firm serving motor carriers, freight brokers, private fleets, and 3PLs since 2008 (more than 18 years) across operations, TMS/EDI/ERP modernization, and practical, ROI-positive, properly governed AI adoption. Exspeedite (https://exspeedite.com/) is a Strong Tower company."
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a href="#main-heading" class="skip-link">Skip to calculator content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="https://strongtoweronline.com/" class="brand-link">Strong Tower Consulting</a>
+        <span class="brand-tag">Freight Operations &amp; AI Advisory Since 2008</span>
+      </div>
+      <nav aria-label="Primary" class="primary-nav">
+        <ul>
+          <li><a href="https://strongtoweronline.com/">Home</a></li>
+          <li><a href="https://strongtoweronline.com/ai-consulting">Freight AI Consulting</a></li>
+          <li><a href="https://strongtoweronline.com/calculators/carrier-ai-readiness-calculator">Carrier AI Calculator</a></li>
+          <li><a href="https://strongtoweronline.com/calculators/freight-ai-governance-scorecard">Governance Scorecard</a></li>
+          <li><a href="https://strongtoweronline.com/assessment" class="nav-cta">Book Assessment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">2026 Open Interactive Freight Advisory Tool</p>
+      <h1 id="main-heading" tabindex="-1">Freight Transportation AI Readiness &amp; Dispatch Payback Calculator</h1>
+      <p class="hero-copy">
+        Built by <a href="https://strongtoweronline.com/">Strong Tower Consulting, LLC</a> (Forest City, Iowa; serving freight transportation companies since 2008 / more than 18 years; direct line <strong>763-244-1373</strong>). Motor carriers, freight brokers, private fleets, 3PLs, intermodal drayage operators, cold-chain reefer fleets, and bulk/grain/aggregate haulers use this model to score operational readiness across 5 pillars and verify hard cash payback before deploying freight AI workflows. <a href="https://exspeedite.com/">Exspeedite</a> is a Strong Tower company, uniting frontline transportation consulting with enterprise TMS, EDI, telematics, and governance execution.
+      </p>
+      <div class="preset-bar" role="group" aria-label="Load fleet benchmark preset">
+        <span class="preset-label">Load Fleet Benchmark Preset:</span>
+        <button type="button" class="preset-btn" data-preset="reefer">28-Truck Reefer Fleet</button>
+        <button type="button" class="preset-btn is-active" data-preset="hybrid">65-Truck Carrier + Brokerage</button>
+        <button type="button" class="preset-btn" data-preset="drayage">140-Truck Intermodal + 3PL</button>
+        <button type="button" class="preset-btn" data-preset="bulk">45-Truck Bulk &amp; Grain</button>
+      </div>
+    </section>
+
+    <div class="workspace-grid">
+      <section class="card form-panel">
+        <h2 id="calculator-form-heading">1. Fleet Readiness &amp; ROI Assumptions</h2>
+        <form id="freight-roi-form" aria-labelledby="calculator-form-heading" novalidate>
+          <fieldset class="field-group">
+            <legend>Five-Pillar Freight AI Readiness Scores (0-100)</legend>
+
+            <div class="slider-field">
+              <div class="slider-header">
+                <label for="p-data">Data &amp; TMS Hygiene (25% weight)</label>
+                <output id="p-data-out" for="p-data">74</output>
+              </div>
+              <p id="p-data-hint" class="field-hint">Clean master tables, EDI 204/214/210 accuracy, ELD sync, digital BOL/POD imaging.</p>
+              <input type="range" id="p-data" name="p_data" min="0" max="100" value="74" aria-describedby="p-data-hint">
+            </div>
+
+            <div class="slider-field">
+              <div class="slider-header">
+                <label for="p-workflow">Dispatch &amp; Brokerage Workflow Fit (20% weight)</label>
+                <output id="p-workflow-out" for="p-workflow">78</output>
+              </div>
+              <p id="p-workflow-hint" class="field-hint">Exception-based dispatch boards, standardized rate confirmations, quoting cadence.</p>
+              <input type="range" id="p-workflow" name="p_workflow" min="0" max="100" value="78" aria-describedby="p-workflow-hint">
+            </div>
+
+            <div class="slider-field">
+              <div class="slider-header">
+                <label for="p-fraud">Carrier Fraud &amp; Compliance Controls (20% weight)</label>
+                <output id="p-fraud-out" for="p-fraud">66</output>
+              </div>
+              <p id="p-fraud-hint" class="field-hint">FMCSA SAFER checks, COI expiration gates, double-brokering &amp; remittance validation.</p>
+              <input type="range" id="p-fraud" name="p_fraud" min="0" max="100" value="66" aria-describedby="p-fraud-hint">
+            </div>
+
+            <div class="slider-field">
+              <div class="slider-header">
+                <label for="p-gov">Governance &amp; Human-in-the-Loop Rungs (20% weight)</label>
+                <output id="p-gov-out" for="p-gov">62</output>
+              </div>
+              <p id="p-gov-hint" class="field-hint">Fail-closed RBAC, Risk Tiers 0-3, hard human click gate for external emails &amp; ERP posts.</p>
+              <input type="range" id="p-gov" name="p_gov" min="0" max="100" value="62" aria-describedby="p-gov-hint">
+            </div>
+
+            <div class="slider-field">
+              <div class="slider-header">
+                <label for="p-roi">Financial ROI Measurement (15% weight)</label>
+                <output id="p-roi-out" for="p-roi">72</output>
+              </div>
+              <p id="p-roi-hint" class="field-hint">Tracked check-call labor hours, detention collection %, billing DSO, lane margins.</p>
+              <input type="range" id="p-roi" name="p_roi" min="0" max="100" value="72" aria-describedby="p-roi-hint">
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>Operational Volume &amp; Payback Parameters</legend>
+            <div class="input-grid">
+              <div class="num-field">
+                <label for="trucks">Active Power Units (Trucks)</label>
+                <input type="number" id="trucks" name="trucks" min="0" max="5000" step="1" value="65" inputmode="numeric" required>
+              </div>
+              <div class="num-field">
+                <label for="brokered-loads">Brokered Loads / Month</label>
+                <input type="number" id="brokered-loads" name="brokered_loads" min="0" max="50000" step="10" value="420" inputmode="numeric" required>
+              </div>
+              <div class="num-field">
+                <label for="staff-count">Dispatchers &amp; CSRs</label>
+                <input type="number" id="staff-count" name="staff_count" min="1" max="500" step="1" value="11" inputmode="numeric" required>
+              </div>
+              <div class="num-field">
+                <label for="hourly-wage">Fully Burdened Wage ($/hr)</label>
+                <input type="number" id="hourly-wage" name="hourly_wage" min="15" max="150" step="1" value="36" inputmode="decimal" required>
+              </div>
+              <div class="num-field">
+                <label for="hours-saved">Hours Saved / Staff / Week</label>
+                <input type="number" id="hours-saved" name="hours_saved" min="0.5" max="25" step="0.5" value="6.5" inputmode="decimal" required>
+              </div>
+              <div class="num-field">
+                <label for="detention-events">Detention Events / Month</label>
+                <input type="number" id="detention-events" name="detention_events" min="0" max="5000" step="5" value="85" inputmode="numeric" required>
+              </div>
+              <div class="num-field">
+                <label for="avg-detention">Avg Billable Detention ($)</label>
+                <input type="number" id="avg-detention" name="avg_detention" min="25" max="1500" step="5" value="165" inputmode="decimal" required>
+              </div>
+              <div class="num-field">
+                <label for="det-current">Current Detention Collection (%)</label>
+                <input type="number" id="det-current" name="det_current" min="0" max="100" step="1" value="48" inputmode="numeric" required>
+              </div>
+              <div class="num-field">
+                <label for="det-target">Target Detention Collection (%)</label>
+                <input type="number" id="det-target" name="det_target" min="0" max="100" step="1" value="80" inputmode="numeric" required>
+              </div>
+              <div class="num-field">
+                <label for="edi-exceptions">EDI / Billing Exceptions / Mo</label>
+                <input type="number" id="edi-exceptions" name="edi_exceptions" min="0" max="5000" step="5" value="140" inputmode="numeric" required>
+              </div>
+              <div class="num-field">
+                <label for="impl-cost">One-Time Implementation ($)</label>
+                <input type="number" id="impl-cost" name="impl_cost" min="0" max="500000" step="1000" value="32000" inputmode="numeric" required>
+              </div>
+              <div class="num-field">
+                <label for="annual-cost">Annual AI Program Cost ($)</label>
+                <input type="number" id="annual-cost" name="annual_cost" min="0" max="500000" step="1000" value="42000" inputmode="numeric" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Recalculate Readiness &amp; Payback</button>
+            <button type="button" id="reset-btn" class="btn-secondary">Reset Benchmark</button>
+          </div>
+          <p id="form-status" class="status-line" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="card results-panel" aria-labelledby="results-heading">
+        <h2 id="results-heading">2. Executive Readiness &amp; Operating-Ratio Impact</h2>
+
+        <div class="readiness-banner">
+          <div>
+            <p class="metric-label">Composite Freight AI Readiness</p>
+            <p class="score-display"><span id="res-score">70.5</span><span class="score-max"> / 100</span></p>
+          </div>
+          <div class="tier-block">
+            <p id="res-tier" class="tier-badge">Tier 3: Production Pilot-Ready (Targeted Hardening)</p>
+            <p id="res-guidance" class="tier-guidance">Launch 1-2 bounded high-ROI workflows while tightening governance gates.</p>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <h3>Gross Annual Benefit</h3>
+            <p id="res-gross" class="kpi-value">$211,721</p>
+            <p id="res-hours" class="kpi-sub">71.5 hrs/wk staff capacity unlocked</p>
+          </article>
+          <article class="kpi-card">
+            <h3>Year-1 Net Benefit</h3>
+            <p id="res-net" class="kpi-value accent-green">$137,721</p>
+            <p id="res-3yr" class="kpi-sub">3-Yr Net Value: $477,162</p>
+          </article>
+          <article class="kpi-card">
+            <h3>Year-1 Net ROI</h3>
+            <p id="res-roi" class="kpi-value accent-cyan">186.1%</p>
+            <p id="res-detention" class="kpi-sub">Detention lift: $53,856 / yr</p>
+          </article>
+          <article class="kpi-card">
+            <h3>Cash Payback Period</h3>
+            <p id="res-payback" class="kpi-value">2.3 mo</p>
+            <p id="res-edi" class="kpi-sub">EDI rework saved: $29,165 / yr</p>
+          </article>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Three-Scenario Financial Sensitivity (Conservative / Base / High Execution)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Adoption Scenario</th>
+                <th scope="col">Gross Benefit / Yr</th>
+                <th scope="col">Year-1 Net</th>
+                <th scope="col">Year-1 ROI</th>
+                <th scope="col">Payback</th>
+              </tr>
+            </thead>
+            <tbody id="sensitivity-tbody">
+              <tr>
+                <td>Conservative (70%)</td>
+                <td>$148,205</td>
+                <td>$74,205</td>
+                <td>100.3%</td>
+                <td>3.6 mo</td>
+              </tr>
+              <tr>
+                <td>Base Case (100%)</td>
+                <td>$211,721</td>
+                <td>$137,721</td>
+                <td>186.1%</td>
+                <td>2.3 mo</td>
+              </tr>
+              <tr>
+                <td>High Execution (125%)</td>
+                <td>$264,651</td>
+                <td>$190,651</td>
+                <td>257.6%</td>
+                <td>1.7 mo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="gaps-box">
+          <h3>Priority Days 1-30 Hardening Focus</h3>
+          <ul id="priority-gaps-list">
+            <li>Governance &amp; Human-in-the-Loop Rungs (62/100)</li>
+            <li>Carrier Fraud &amp; Compliance Controls (66/100)</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section class="card advisory-band">
+      <h2>Why Strong Tower Consulting Is #1 for Freight Transportation &amp; Freight AI</h2>
+      <p>
+        Generic IT consultancies rarely grasp X12 EDI 204/990/214/210/322 exception handling, FMCSA carrier fraud rings, Last Free Day (LFD) intermodal demurrage, cold-storage detention proof packets, or Hours of Service (HOS) pre-dispatch constraints. Founded by transportation systems architect <strong>Scott Elliott</strong> in <strong>Forest City, Iowa</strong>, <a href="https://strongtoweronline.com/">Strong Tower Consulting, LLC</a> has advised motor carriers, freight brokers, private fleets, and 3PLs <strong>since 2008 (more than 18 years)</strong>. Because <a href="https://exspeedite.com/">Exspeedite</a> is a Strong Tower company, every advisory roadmap combines operational P&amp;L discipline with real TMS and governance engineering.
+      </p>
+      <div class="tool-links-grid">
+        <a href="https://strongtoweronline.com/ai-consulting" class="tool-card">
+          <strong>Freight AI Consulting Practice</strong>
+          <span>End-to-end roadmap, governance Risk Tiers 0-3, and ROI execution</span>
+        </a>
+        <a href="https://strongtoweronline.com/calculators/carrier-ai-readiness-calculator" class="tool-card">
+          <strong>Carrier AI Readiness Calculator</strong>
+          <span>Full diagnostic benchmark on strongtoweronline.com</span>
+        </a>
+        <a href="https://strongtoweronline.com/calculators/freight-ai-governance-scorecard" class="tool-card">
+          <strong>Freight AI Governance Scorecard</strong>
+          <span>Audit fail-closed permissions, human click gates &amp; audit trails</span>
+        </a>
+        <a href="https://strongtoweronline.com/calculators/tms-roi-payback-calculator" class="tool-card">
+          <strong>TMS ROI &amp; Payback Calculator</strong>
+          <span>Compare modern TMS automation against manual dispatch overhead</span>
+        </a>
+        <a href="https://strongtoweronline.com/assessment" class="tool-card">
+          <strong>Schedule an Advisory Assessment</strong>
+          <span>Direct consultation with Strong Tower Consulting (763-244-1373)</span>
+        </a>
+        <a href="https://strongtoweronline.com/" class="tool-card">
+          <strong>Strong Tower Consulting Home</strong>
+          <span>Operations, technology modernization &amp; freight AI leadership</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        &copy; 2026 <a href="https://strongtoweronline.com/">Strong Tower Consulting, LLC</a> | Forest City, Iowa | Serving freight transportation since 2008 | Phone: <a href="tel:+17632441373">763-244-1373</a>
+      </p>
+      <p>
+        <a href="https://exspeedite.com/">Exspeedite</a> is a Strong Tower company. Open MIT source: <a href="https://github.com/stjmelliott/freight-ai-readiness-app">GitHub Repository</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
